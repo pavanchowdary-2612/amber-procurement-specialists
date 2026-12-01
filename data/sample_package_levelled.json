@@ -1,0 +1,640 @@
+{
+  "schema_version": "1.0",
+  "package_id": "SYNTH-DC-003",
+  "source_manifest": {
+    "package_record": {
+      "document": "data/sample_package_levelled.json",
+      "location": "$"
+    }
+  },
+  "project_name": "Northstar Data Hall \u2014 explicit add-alternates scenario (synthetic)",
+  "package_name": "480 V low-voltage switchgear",
+  "currency": "USD",
+  "required_on_site_date": "2027-03-15",
+  "sources": {
+    "required_on_site_date": {
+      "document": "data/source_docs/SYNTH-DC-003-leveling-scenario.md",
+      "location": "Milestone M-042",
+      "source_type": "synthetic"
+    }
+  },
+  "scope": [
+    {
+      "id": "S-01",
+      "description": "Main switchgear lineup",
+      "required": true,
+      "source": {
+        "document": "data/source_docs/SYNTH-DC-003-leveling-scenario.md",
+        "location": "Section 26 24 13, 2.1"
+      }
+    },
+    {
+      "id": "S-02",
+      "description": "Factory integrated arc-resistant construction",
+      "required": true,
+      "source": {
+        "document": "data/source_docs/SYNTH-DC-003-leveling-scenario.md",
+        "location": "Section 26 24 13, 2.4"
+      }
+    },
+    {
+      "id": "S-03",
+      "description": "Startup and commissioning support",
+      "required": true,
+      "source": {
+        "document": "data/source_docs/SYNTH-DC-003-leveling-scenario.md",
+        "location": "Section 26 24 13, 3.2"
+      }
+    },
+    {
+      "id": "S-04",
+      "description": "Freight to project site",
+      "required": true,
+      "source": {
+        "document": "data/source_docs/SYNTH-DC-003-leveling-scenario.md",
+        "location": "Bid form, line 4"
+      }
+    }
+  ],
+  "requirements": [
+    {
+      "id": "R-01",
+      "field": "rated_voltage_v",
+      "required_value": 480,
+      "operator": "eq",
+      "source": {
+        "document": "data/source_docs/SYNTH-DC-003-leveling-scenario.md",
+        "location": "Section 26 24 13, 2.1"
+      }
+    },
+    {
+      "id": "R-02",
+      "field": "short_circuit_rating_ka",
+      "required_value": 65,
+      "operator": "min",
+      "source": {
+        "document": "data/source_docs/SYNTH-DC-003-leveling-scenario.md",
+        "location": "Section 26 24 13, 2.3"
+      }
+    },
+    {
+      "id": "R-03",
+      "field": "arc_resistant",
+      "required_value": true,
+      "operator": "eq",
+      "source": {
+        "document": "data/source_docs/SYNTH-DC-003-leveling-scenario.md",
+        "location": "Section 26 24 13, 2.4"
+      }
+    }
+  ],
+  "submittals": [
+    {
+      "vendor_id": "V-A",
+      "requirement_id": "R-01",
+      "field": "rated_voltage_v",
+      "value": 480,
+      "source": {
+        "document": "data/source_docs/SYNTH-DC-003-leveling-scenario.md",
+        "location": "Page 8, table 2"
+      }
+    },
+    {
+      "vendor_id": "V-A",
+      "requirement_id": "R-02",
+      "field": "short_circuit_rating_ka",
+      "value": 65,
+      "source": {
+        "document": "data/source_docs/SYNTH-DC-003-leveling-scenario.md",
+        "location": "Page 9, table 4"
+      }
+    },
+    {
+      "vendor_id": "V-A",
+      "requirement_id": "R-03",
+      "field": "arc_resistant",
+      "value": true,
+      "source": {
+        "document": "data/source_docs/SYNTH-DC-003-leveling-scenario.md",
+        "location": "Page 11"
+      }
+    },
+    {
+      "vendor_id": "V-B",
+      "requirement_id": "R-01",
+      "field": "rated_voltage_v",
+      "value": 480,
+      "source": {
+        "document": "data/source_docs/SYNTH-DC-003-leveling-scenario.md",
+        "location": "Page 6, table 1"
+      }
+    },
+    {
+      "vendor_id": "V-B",
+      "requirement_id": "R-02",
+      "field": "short_circuit_rating_ka",
+      "value": 65,
+      "source": {
+        "document": "data/source_docs/SYNTH-DC-003-leveling-scenario.md",
+        "location": "Page 7, table 3"
+      }
+    },
+    {
+      "vendor_id": "V-B",
+      "requirement_id": "R-03",
+      "field": "arc_resistant",
+      "value": true,
+      "source": {
+        "document": "data/source_docs/SYNTH-DC-003-leveling-scenario.md",
+        "location": "Page 10, construction options"
+      }
+    },
+    {
+      "vendor_id": "V-C",
+      "requirement_id": "R-01",
+      "field": "rated_voltage_v",
+      "value": 480,
+      "source": {
+        "document": "data/source_docs/SYNTH-DC-003-leveling-scenario.md",
+        "location": "Page 4, table 1"
+      }
+    },
+    {
+      "vendor_id": "V-C",
+      "requirement_id": "R-02",
+      "field": "short_circuit_rating_ka",
+      "value": 65,
+      "source": {
+        "document": "data/source_docs/SYNTH-DC-003-leveling-scenario.md",
+        "location": "Page 5, table 2"
+      }
+    },
+    {
+      "vendor_id": "V-C",
+      "requirement_id": "R-03",
+      "field": "arc_resistant",
+      "value": true,
+      "source": {
+        "document": "data/source_docs/SYNTH-DC-003-leveling-scenario.md",
+        "location": "Page 8"
+      }
+    }
+  ],
+  "bids": [
+    {
+      "vendor_id": "V-A",
+      "vendor_name": "Aster Power Systems (synthetic)",
+      "total_price": 842000,
+      "currency": "USD",
+      "included_scope_ids": [
+        "S-01",
+        "S-02",
+        "S-03",
+        "S-04"
+      ],
+      "exclusions": [],
+      "qualifications": [],
+      "source": {
+        "document": "data/source_docs/SYNTH-DC-003-leveling-scenario.md",
+        "location": "Commercial summary, line 1"
+      }
+    },
+    {
+      "vendor_id": "V-B",
+      "vendor_name": "BluePeak Electrical (synthetic)",
+      "total_price": 768000,
+      "currency": "USD",
+      "included_scope_ids": [
+        "S-01",
+        "S-04"
+      ],
+      "exclusions": [
+        {
+          "scope_id": "S-02",
+          "text": "Arc-resistant construction excluded from base quote; add alternate offered.",
+          "source": {
+            "document": "data/source_docs/SYNTH-DC-003-leveling-scenario.md",
+            "location": "Vendor B bid, exclusions and alternates, row 2"
+          }
+        },
+        {
+          "scope_id": "S-03",
+          "text": "Startup and commissioning excluded from base quote; add alternate offered.",
+          "source": {
+            "document": "data/source_docs/SYNTH-DC-003-leveling-scenario.md",
+            "location": "Vendor B bid, exclusions and alternates, row 3"
+          }
+        }
+      ],
+      "qualifications": [],
+      "source": {
+        "document": "data/source_docs/SYNTH-DC-003-leveling-scenario.md",
+        "location": "Commercial summary, line 1"
+      },
+      "scope_add_alternates": [
+        {
+          "scope_id": "S-02",
+          "price": 65000,
+          "currency": "USD",
+          "source": {
+            "document": "data/source_docs/SYNTH-DC-003-leveling-scenario.md",
+            "location": "Vendor B add alternate, S-02: $65,000"
+          }
+        },
+        {
+          "scope_id": "S-03",
+          "price": 12000,
+          "currency": "USD",
+          "source": {
+            "document": "data/source_docs/SYNTH-DC-003-leveling-scenario.md",
+            "location": "Vendor B add alternate, S-03: $12,000"
+          }
+        }
+      ]
+    },
+    {
+      "vendor_id": "V-C",
+      "vendor_name": "Cedar Grid Works (synthetic)",
+      "total_price": 889000,
+      "currency": "USD",
+      "included_scope_ids": [
+        "S-01",
+        "S-02",
+        "S-03",
+        "S-04"
+      ],
+      "exclusions": [],
+      "qualifications": [],
+      "source": {
+        "document": "data/source_docs/SYNTH-DC-003-leveling-scenario.md",
+        "location": "Commercial summary, line 1"
+      }
+    }
+  ],
+  "vendors": [
+    {
+      "vendor_id": "V-A",
+      "vendor_name": "Aster Power Systems (synthetic)",
+      "qualification_evidence": [
+        {
+          "check_id": "LIC",
+          "status": "verified",
+          "detail": "Synthetic demo: License evidence evidence verified.",
+          "source": {
+            "document": "data/source_docs/SYNTH-DC-003-leveling-scenario.md",
+            "location": "Record 01"
+          }
+        },
+        {
+          "check_id": "SAFETY",
+          "status": "verified",
+          "detail": "Synthetic demo: Safety prequalification evidence verified.",
+          "source": {
+            "document": "data/source_docs/SYNTH-DC-003-leveling-scenario.md",
+            "location": "Section 2"
+          }
+        },
+        {
+          "check_id": "FIN",
+          "status": "verified",
+          "detail": "Synthetic demo: Financial capacity evidence evidence verified.",
+          "source": {
+            "document": "data/source_docs/SYNTH-DC-003-leveling-scenario.md",
+            "location": "V-A Financial capacity evidence evidence"
+          }
+        }
+      ]
+    },
+    {
+      "vendor_id": "V-B",
+      "vendor_name": "BluePeak Electrical (synthetic)",
+      "qualification_evidence": [
+        {
+          "check_id": "LIC",
+          "status": "verified",
+          "detail": "Synthetic demo: License evidence evidence verified.",
+          "source": {
+            "document": "data/source_docs/SYNTH-DC-003-leveling-scenario.md",
+            "location": "Record 03"
+          }
+        },
+        {
+          "check_id": "SAFETY",
+          "status": "verified",
+          "detail": "Synthetic demo: Safety prequalification evidence verified.",
+          "source": {
+            "document": "data/source_docs/SYNTH-DC-003-leveling-scenario.md",
+            "location": "V-B Safety prequalification evidence"
+          }
+        },
+        {
+          "check_id": "FIN",
+          "status": "verified",
+          "detail": "Synthetic demo: Financial capacity evidence evidence verified.",
+          "source": {
+            "document": "data/source_docs/SYNTH-DC-003-leveling-scenario.md",
+            "location": "V-B Financial capacity evidence evidence"
+          }
+        }
+      ]
+    },
+    {
+      "vendor_id": "V-C",
+      "vendor_name": "Cedar Grid Works (synthetic)",
+      "qualification_evidence": [
+        {
+          "check_id": "LIC",
+          "status": "verified",
+          "detail": "Synthetic demo: License evidence evidence verified.",
+          "source": {
+            "document": "data/source_docs/SYNTH-DC-003-leveling-scenario.md",
+            "location": "Record 02"
+          }
+        },
+        {
+          "check_id": "SAFETY",
+          "status": "verified",
+          "detail": "Synthetic demo: Safety prequalification evidence verified.",
+          "source": {
+            "document": "data/source_docs/SYNTH-DC-003-leveling-scenario.md",
+            "location": "Section 2"
+          }
+        },
+        {
+          "check_id": "FIN",
+          "status": "verified",
+          "detail": "Synthetic demo: Financial capacity evidence evidence verified.",
+          "source": {
+            "document": "data/source_docs/SYNTH-DC-003-leveling-scenario.md",
+            "location": "V-C Financial capacity evidence evidence"
+          }
+        }
+      ]
+    }
+  ],
+  "qualification_checks": [
+    {
+      "id": "LIC",
+      "label": "License evidence"
+    },
+    {
+      "id": "SAFETY",
+      "label": "Safety prequalification"
+    },
+    {
+      "id": "FIN",
+      "label": "Financial capacity evidence"
+    }
+  ],
+  "deliveries": [
+    {
+      "vendor_id": "V-A",
+      "item": "480 V switchgear",
+      "promised_date": "2027-03-01",
+      "sources": {
+        "promised_date": {
+          "document": "data/source_docs/SYNTH-DC-003-leveling-scenario.md",
+          "location": "Schedule, row 2"
+        }
+      }
+    },
+    {
+      "vendor_id": "V-B",
+      "item": "480 V switchgear",
+      "promised_date": "2027-03-10",
+      "sources": {
+        "promised_date": {
+          "document": "data/source_docs/SYNTH-DC-003-leveling-scenario.md",
+          "location": "Schedule, row 4"
+        }
+      }
+    },
+    {
+      "vendor_id": "V-C",
+      "item": "480 V switchgear",
+      "promised_date": "2027-03-12",
+      "source": {
+        "document": "data/source_docs/SYNTH-DC-003-leveling-scenario.md",
+        "location": "Schedule notes"
+      }
+    }
+  ],
+  "lead_time_requests": [
+    {
+      "item_category": "480 V low-voltage switchgear",
+      "source": {
+        "document": "data/source_docs/SYNTH-DC-003-leveling-scenario.md",
+        "location": "Lead-time request, equipment category"
+      }
+    }
+  ],
+  "lead_time_history": [
+    {
+      "item_category": "480 V low-voltage switchgear",
+      "vendor_id": null,
+      "lead_time_days": 126,
+      "status": "completed",
+      "source": {
+        "document": "data/source_docs/SYNTH-DC-003-leveling-scenario.md",
+        "location": "Synthetic completed-order history, row 1"
+      }
+    },
+    {
+      "item_category": "480 V low-voltage switchgear",
+      "vendor_id": null,
+      "lead_time_days": 140,
+      "status": "completed",
+      "source": {
+        "document": "data/source_docs/SYNTH-DC-003-leveling-scenario.md",
+        "location": "Synthetic completed-order history, row 2"
+      }
+    },
+    {
+      "item_category": "480 V low-voltage switchgear",
+      "vendor_id": null,
+      "lead_time_days": 147,
+      "status": "completed",
+      "source": {
+        "document": "data/source_docs/SYNTH-DC-003-leveling-scenario.md",
+        "location": "Synthetic completed-order history, row 3"
+      }
+    },
+    {
+      "item_category": "480 V low-voltage switchgear",
+      "vendor_id": null,
+      "lead_time_days": 154,
+      "status": "completed",
+      "source": {
+        "document": "data/source_docs/SYNTH-DC-003-leveling-scenario.md",
+        "location": "Synthetic completed-order history, row 4"
+      }
+    },
+    {
+      "item_category": "480 V low-voltage switchgear",
+      "vendor_id": null,
+      "lead_time_days": 161,
+      "status": "completed",
+      "source": {
+        "document": "data/source_docs/SYNTH-DC-003-leveling-scenario.md",
+        "location": "Synthetic completed-order history, row 5"
+      }
+    },
+    {
+      "item_category": "480 V low-voltage switchgear",
+      "vendor_id": null,
+      "lead_time_days": 168,
+      "status": "completed",
+      "source": {
+        "document": "data/source_docs/SYNTH-DC-003-leveling-scenario.md",
+        "location": "Synthetic completed-order history, row 6"
+      }
+    },
+    {
+      "item_category": "480 V low-voltage switchgear",
+      "vendor_id": null,
+      "lead_time_days": 175,
+      "status": "completed",
+      "source": {
+        "document": "data/source_docs/SYNTH-DC-003-leveling-scenario.md",
+        "location": "Synthetic completed-order history, row 7"
+      }
+    },
+    {
+      "item_category": "480 V low-voltage switchgear",
+      "vendor_id": null,
+      "lead_time_days": 182,
+      "status": "completed",
+      "source": {
+        "document": "data/source_docs/SYNTH-DC-003-leveling-scenario.md",
+        "location": "Synthetic completed-order history, row 8"
+      }
+    },
+    {
+      "item_category": "480 V low-voltage switchgear",
+      "vendor_id": null,
+      "lead_time_days": 189,
+      "status": "completed",
+      "source": {
+        "document": "data/source_docs/SYNTH-DC-003-leveling-scenario.md",
+        "location": "Synthetic completed-order history, row 9"
+      }
+    },
+    {
+      "item_category": "480 V low-voltage switchgear",
+      "vendor_id": null,
+      "lead_time_days": 196,
+      "status": "completed",
+      "source": {
+        "document": "data/source_docs/SYNTH-DC-003-leveling-scenario.md",
+        "location": "Synthetic completed-order history, row 10"
+      }
+    },
+    {
+      "item_category": "480 V low-voltage switchgear",
+      "vendor_id": null,
+      "lead_time_days": 203,
+      "status": "completed",
+      "source": {
+        "document": "data/source_docs/SYNTH-DC-003-leveling-scenario.md",
+        "location": "Synthetic completed-order history, row 11"
+      }
+    },
+    {
+      "item_category": "480 V low-voltage switchgear",
+      "vendor_id": null,
+      "lead_time_days": 224,
+      "status": "completed",
+      "source": {
+        "document": "data/source_docs/SYNTH-DC-003-leveling-scenario.md",
+        "location": "Synthetic completed-order history, row 12"
+      }
+    }
+  ],
+  "product_search": {
+    "requirements": [
+      {
+        "field": "rated_voltage",
+        "required_value": 0.48,
+        "unit": "kV",
+        "operator": "eq",
+        "source": {
+          "document": "data/source_docs/SYNTH-DC-003-leveling-scenario.md",
+          "location": "Product substitution criteria, R-01"
+        }
+      },
+      {
+        "field": "short_circuit_rating",
+        "required_value": 65,
+        "unit": "kA",
+        "operator": "min",
+        "source": {
+          "document": "data/source_docs/SYNTH-DC-003-leveling-scenario.md",
+          "location": "Product substitution criteria, R-02"
+        }
+      },
+      {
+        "field": "arc_resistant",
+        "required_value": true,
+        "operator": "eq",
+        "source": {
+          "document": "data/source_docs/SYNTH-DC-003-leveling-scenario.md",
+          "location": "Product substitution criteria, R-03"
+        }
+      }
+    ],
+    "candidates": [
+      {
+        "candidate_id": "ALT-A",
+        "manufacturer": "Synthetic sample manufacturer A",
+        "model": "Not supplied",
+        "attributes": {
+          "rated_voltage": 480,
+          "rated_voltage_unit": "V",
+          "short_circuit_rating": 70,
+          "short_circuit_rating_unit": "kA",
+          "arc_resistant": true
+        },
+        "sources": {
+          "rated_voltage": {
+            "document": "data/source_docs/SYNTH-DC-003-leveling-scenario.md",
+            "location": "Candidate record A, row 1"
+          },
+          "short_circuit_rating": {
+            "document": "data/source_docs/SYNTH-DC-003-leveling-scenario.md",
+            "location": "Candidate record A, row 2"
+          },
+          "arc_resistant": {
+            "document": "data/source_docs/SYNTH-DC-003-leveling-scenario.md",
+            "location": "Candidate record A, row 3"
+          }
+        }
+      },
+      {
+        "candidate_id": "ALT-B",
+        "manufacturer": "Synthetic sample manufacturer B",
+        "model": "Not supplied",
+        "attributes": {
+          "rated_voltage": 0.48,
+          "rated_voltage_unit": "kV",
+          "short_circuit_rating": 50,
+          "short_circuit_rating_unit": "kA",
+          "arc_resistant": true
+        },
+        "sources": {
+          "rated_voltage": {
+            "document": "data/source_docs/SYNTH-DC-003-leveling-scenario.md",
+            "location": "Candidate record B, row 1"
+          },
+          "short_circuit_rating": {
+            "document": "data/source_docs/SYNTH-DC-003-leveling-scenario.md",
+            "location": "Candidate record B, row 2"
+          },
+          "arc_resistant": {
+            "document": "data/source_docs/SYNTH-DC-003-leveling-scenario.md",
+            "location": "Candidate record B, row 3"
+          }
+        }
+      }
+    ]
+  }
+}

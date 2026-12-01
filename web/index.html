@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Amber | Procurement Review</title><link rel="stylesheet" href="/style.css"></head>
+<body>
+<header><div class="brand"><span class="mark">A</span><div><b>AMBER</b><small>PROCUREMENT REVIEW</small></div></div><span class="tag">TRACK 03 · PROCUREMENT SPECIALISTS</span></header>
+<main>
+  <section class="intro"><div><p class="eyebrow">CONSTRUCTION PROCUREMENT · EXAMPLE DATA</p><h1>Check a bid package</h1><p>Compare bid scope, product requirements, supplier records, and delivery dates in one review. Start with the plain-language result; open specialist details only when you need the evidence.</p><div class="howto"><b>How to use this demo</b><span>1. Choose an example</span><span>2. Run the review</span><span>3. Read the decision brief</span></div></div><div class="actions"><label for="case">EXAMPLE PACKAGE<select id="case"><option value="risk">Needs review</option><option value="clean">Checks pass</option><option value="levelled">Scope add-alternates</option></select></label><button id="run">Review this package <span>→</span></button><small class="synthetic-note">Fictional sample; no client files.</small></div></section>
+  <section class="package-bar"><div><small>PROJECT</small><b id="project">Loading…</b></div><div><small>PACKAGE</small><b id="package-name">—</b></div><div><small>REQUIRED ON SITE</small><b id="date">—</b></div><div><small>PACKAGE CONTENT</small><b id="input-count">—</b></div></section>
+  <section id="sec-ingest" class="ingest-box"><div><p class="eyebrow">LOCAL SOURCE READER</p><h2>Extract PDF pages or spreadsheet rows</h2><p>Files stay in memory and are not saved or sent to a model. Extraction preserves page or sheet-and-row locations; a person still maps and verifies facts before running the specialists.</p></div><div class="ingest-controls"><input id="source-file" type="file" accept=".pdf,.xlsx,application/pdf,application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"><button id="ingest">Extract source text</button></div><p id="ingest-status" class="plain-note" aria-live="polite"></p><div id="ingest-results" class="hidden"></div></section>
+  <section class="ingest-box vendor-search"><div><p class="eyebrow">OPTIONAL PUBLIC SEARCH · USA</p><h2>Find federal award recipients</h2><p>Search USAspending by NAICS code and optional state. Only these filters leave your browser; no bid documents or package data are sent. Results are discovery leads, not qualified suppliers.</p></div><div class="ingest-controls"><label>NAICS code<input id="vendor-naics" inputmode="numeric" maxlength="6" placeholder="e.g. 238210"></label><label>State (optional)<input id="vendor-state" maxlength="2" placeholder="e.g. TX"></label><button id="vendor-search">Search public records</button></div><p id="vendor-status" class="plain-note" aria-live="polite"></p><div id="vendor-results" class="hidden"></div></section>
+  <section id="brief" class="brief hidden" aria-live="polite">
+    <div class="brief-heading"><div><p class="eyebrow">PACKAGE REVIEW RESULT</p><h2 id="result-title"></h2><p id="result-description"></p></div><span id="result-status" class="result-status"></span></div>
+    <div id="key-findings" class="quick-grid"></div>
+    <div class="next-step"><b>Recommended next step</b><p id="next-step"></p></div>
+    <p id="run-meta" class="run-meta"></p>
+  </section>
+  <section id="agent-details" class="agent-details hidden"><div class="details-heading"><h2>Specialist checks</h2><p>Expand a section for detailed findings and source records.</p></div>
+    <details id="sec-bids" class="agent-card"><summary><span>01 · Compare bid scope and prices</span><span id="bid-count" class="detail-count"></span></summary><div id="bids" class="agent-content"></div></details>
+    <details id="sec-spec" class="agent-card"><summary><span>02 · Check products against the spec</span><span id="spec-count" class="detail-count"></span></summary><div id="spec" class="agent-content"></div></details>
+    <details id="sec-vendors" class="agent-card"><summary><span>03 · Review supplier records</span><span id="vendor-count" class="detail-count"></span></summary><div id="vendors" class="agent-content"></div></details>
+    <details id="sec-delivery" class="agent-card"><summary><span>04 · Check delivery dates</span><span id="delivery-count" class="detail-count"></span></summary><div id="delivery" class="agent-content"></div></details>
+    <details id="sec-lead" class="agent-card"><summary><span>05 · Estimate historical lead time</span><span id="lead-count" class="detail-count"></span></summary><div id="lead" class="agent-content"></div></details>
+    <details id="sec-product" class="agent-card"><summary><span>06 · Compare supplied product alternatives</span><span id="product-count" class="detail-count"></span></summary><div id="product" class="agent-content"></div></details>
+    <details id="sec-review" class="agent-card"><summary><span>07 · Items needing a person</span><span id="review-count" class="detail-count"></span></summary><div id="review" class="agent-content"></div></details>
+    <details class="raw"><summary>Developer view · structured API result</summary><pre id="json">Run the review to inspect structured output.</pre></details>
+  </section>
+  <p class="footnote">Synthetic example data. This tool organizes evidence for review; procurement staff make the final decision.</p>
+</main>
+<div id="source-modal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="source-title"><div class="modal-card"><div class="modal-heading"><div><h2 id="source-title">Cited source</h2><p id="source-location"></p></div><button id="close-source" class="close-button" aria-label="Close source">Close</button></div><pre id="source-content">Loading source…</pre></div></div>
+<script src="/app.js"></script></body></html>

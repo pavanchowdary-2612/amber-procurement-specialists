@@ -1,0 +1,375 @@
+{
+  "schema_version": "1.0",
+  "package_id": "SYNTH-DC-001",
+  "source_manifest": {"package_record": {"document": "data/sample_package.json", "location": "$"}},
+  "project_name": "Northstar Data Hall (synthetic demonstration project)",
+  "package_name": "480 V low-voltage switchgear",
+  "currency": "USD",
+  "required_on_site_date": "2027-03-15",
+  "sources": {
+    "required_on_site_date": {
+      "document": "data/source_docs/SYNTH-DC-001-sourcebook.md",
+      "location": "Milestone M-042",
+      "source_type": "synthetic"
+    }
+  },
+  "scope": [
+    {
+      "id": "S-01",
+      "description": "Main switchgear lineup",
+      "required": true,
+      "source": {
+        "document": "data/source_docs/SYNTH-DC-001-sourcebook.md",
+        "location": "Section 26 24 13, 2.1"
+      }
+    },
+    {
+      "id": "S-02",
+      "description": "Factory integrated arc-resistant construction",
+      "required": true,
+      "source": {
+        "document": "data/source_docs/SYNTH-DC-001-sourcebook.md",
+        "location": "Section 26 24 13, 2.4"
+      }
+    },
+    {
+      "id": "S-03",
+      "description": "Startup and commissioning support",
+      "required": true,
+      "source": {
+        "document": "data/source_docs/SYNTH-DC-001-sourcebook.md",
+        "location": "Section 26 24 13, 3.2"
+      }
+    },
+    {
+      "id": "S-04",
+      "description": "Freight to project site",
+      "required": true,
+      "source": {
+        "document": "data/source_docs/SYNTH-DC-001-sourcebook.md",
+        "location": "Bid form, line 4"
+      }
+    }
+  ],
+  "requirements": [
+    {
+      "id": "R-01",
+      "field": "rated_voltage_v",
+      "required_value": 480,
+      "operator": "eq",
+      "source": {
+        "document": "data/source_docs/SYNTH-DC-001-sourcebook.md",
+        "location": "Section 26 24 13, 2.1"
+      }
+    },
+    {
+      "id": "R-02",
+      "field": "short_circuit_rating_ka",
+      "required_value": 65,
+      "operator": "min",
+      "source": {
+        "document": "data/source_docs/SYNTH-DC-001-sourcebook.md",
+        "location": "Section 26 24 13, 2.3"
+      }
+    },
+    {
+      "id": "R-03",
+      "field": "arc_resistant",
+      "required_value": true,
+      "operator": "eq",
+      "source": {
+        "document": "data/source_docs/SYNTH-DC-001-sourcebook.md",
+        "location": "Section 26 24 13, 2.4"
+      }
+    }
+  ],
+  "submittals": [
+    {
+      "vendor_id": "V-A",
+      "requirement_id": "R-01",
+      "field": "rated_voltage_v",
+      "value": 480,
+      "source": {
+        "document": "data/source_docs/SYNTH-DC-001-sourcebook.md",
+        "location": "Page 8, table 2"
+      }
+    },
+    {
+      "vendor_id": "V-A",
+      "requirement_id": "R-02",
+      "field": "short_circuit_rating_ka",
+      "value": 65,
+      "source": {
+        "document": "data/source_docs/SYNTH-DC-001-sourcebook.md",
+        "location": "Page 9, table 4"
+      }
+    },
+    {
+      "vendor_id": "V-A",
+      "requirement_id": "R-03",
+      "field": "arc_resistant",
+      "value": true,
+      "source": {
+        "document": "data/source_docs/SYNTH-DC-001-sourcebook.md",
+        "location": "Page 11"
+      }
+    },
+    {
+      "vendor_id": "V-B",
+      "requirement_id": "R-01",
+      "field": "rated_voltage_v",
+      "value": 480,
+      "source": {
+        "document": "data/source_docs/SYNTH-DC-001-sourcebook.md",
+        "location": "Page 6, table 1"
+      }
+    },
+    {
+      "vendor_id": "V-B",
+      "requirement_id": "R-02",
+      "field": "short_circuit_rating_ka",
+      "value": 50,
+      "source": {
+        "document": "data/source_docs/SYNTH-DC-001-sourcebook.md",
+        "location": "Page 7, table 3"
+      }
+    },
+    {
+      "vendor_id": "V-B",
+      "requirement_id": "R-03",
+      "field": "arc_resistant",
+      "value": null,
+      "source": {
+        "document": "data/source_docs/SYNTH-DC-001-sourcebook.md",
+        "location": "Page 10, construction options"
+      }
+    },
+    {
+      "vendor_id": "V-C",
+      "requirement_id": "R-01",
+      "field": "rated_voltage_v",
+      "value": 480,
+      "source": {
+        "document": "data/source_docs/SYNTH-DC-001-sourcebook.md",
+        "location": "Page 4, table 1"
+      }
+    },
+    {
+      "vendor_id": "V-C",
+      "requirement_id": "R-02",
+      "field": "short_circuit_rating_ka",
+      "value": 65,
+      "source": {
+        "document": "data/source_docs/SYNTH-DC-001-sourcebook.md",
+        "location": "Page 5, table 2"
+      }
+    },
+    {
+      "vendor_id": "V-C",
+      "requirement_id": "R-03",
+      "field": "arc_resistant",
+      "value": true,
+      "source": {
+        "document": "data/source_docs/SYNTH-DC-001-sourcebook.md",
+        "location": "Page 8"
+      }
+    }
+  ],
+  "bids": [
+    {
+      "vendor_id": "V-A",
+      "vendor_name": "Aster Power Systems (synthetic)",
+      "total_price": 842000,
+      "currency": "USD",
+      "included_scope_ids": [
+        "S-01",
+        "S-02",
+        "S-03",
+        "S-04"
+      ],
+      "exclusions": [],
+      "qualifications": [],
+      "source": {
+        "document": "data/source_docs/SYNTH-DC-001-sourcebook.md",
+        "location": "Commercial summary, line 1"
+      }
+    },
+    {
+      "vendor_id": "V-B",
+      "vendor_name": "BluePeak Electrical (synthetic)",
+      "total_price": 768000,
+      "currency": "USD",
+      "included_scope_ids": [
+        "S-01",
+        "S-04"
+      ],
+      "exclusions": [
+        {
+          "text": "Arc-resistant package excluded",
+          "source": {
+            "document": "data/source_docs/SYNTH-DC-001-sourcebook.md",
+            "location": "Exceptions, item 2"
+          }
+        },
+        {
+          "text": "Startup support excluded",
+          "source": {
+            "document": "data/source_docs/SYNTH-DC-001-sourcebook.md",
+            "location": "Exceptions, item 5"
+          }
+        }
+      ],
+      "qualifications": [
+        {
+          "text": "Price assumes standard freight only",
+          "source": {
+            "document": "data/source_docs/SYNTH-DC-001-sourcebook.md",
+            "location": "Commercial notes, item 3"
+          }
+        }
+      ],
+      "source": {
+        "document": "data/source_docs/SYNTH-DC-001-sourcebook.md",
+        "location": "Commercial summary, line 1"
+      }
+    },
+    {
+      "vendor_id": "V-C",
+      "vendor_name": "Cedar Grid Works (synthetic)",
+      "total_price": 889000,
+      "currency": "USD",
+      "included_scope_ids": [
+        "S-01",
+        "S-02",
+        "S-03",
+        "S-04"
+      ],
+      "exclusions": [],
+      "qualifications": [
+        {
+          "text": "Delivery date subject to factory slot confirmation",
+          "source": {
+            "document": "data/source_docs/SYNTH-DC-001-sourcebook.md",
+            "location": "Schedule notes, item 1"
+          }
+        }
+      ],
+      "source": {
+        "document": "data/source_docs/SYNTH-DC-001-sourcebook.md",
+        "location": "Commercial summary, line 1"
+      }
+    }
+  ],
+  "vendors": [
+    {
+      "vendor_id": "V-A",
+      "vendor_name": "Aster Power Systems (synthetic)",
+      "qualification_evidence": [
+        {
+          "check_id": "LIC",
+          "status": "verified",
+          "detail": "Sample electrical license record is current through 2027-12-31.",
+          "source": {
+            "document": "data/source_docs/SYNTH-DC-001-sourcebook.md",
+            "location": "Record 01"
+          }
+        },
+        {
+          "check_id": "SAFETY",
+          "status": "verified",
+          "detail": "Sample safety prequalification marked complete.",
+          "source": {
+            "document": "data/source_docs/SYNTH-DC-001-sourcebook.md",
+            "location": "Section 2"
+          }
+        }
+      ]
+    },
+    {
+      "vendor_id": "V-B",
+      "vendor_name": "BluePeak Electrical (synthetic)",
+      "qualification_evidence": [
+        {
+          "check_id": "LIC",
+          "status": "flag",
+          "detail": "Sample license evidence expired 2026-08-31.",
+          "source": {
+            "document": "data/source_docs/SYNTH-DC-001-sourcebook.md",
+            "location": "Record 03"
+          }
+        }
+      ]
+    },
+    {
+      "vendor_id": "V-C",
+      "vendor_name": "Cedar Grid Works (synthetic)",
+      "qualification_evidence": [
+        {
+          "check_id": "LIC",
+          "status": "verified",
+          "detail": "Sample electrical license record is current through 2027-09-30.",
+          "source": {
+            "document": "data/source_docs/SYNTH-DC-001-sourcebook.md",
+            "location": "Record 02"
+          }
+        },
+        {
+          "check_id": "SAFETY",
+          "status": "verified",
+          "detail": "Sample safety prequalification marked complete.",
+          "source": {
+            "document": "data/source_docs/SYNTH-DC-001-sourcebook.md",
+            "location": "Section 2"
+          }
+        }
+      ]
+    }
+  ],
+  "qualification_checks": [
+    {
+      "id": "LIC",
+      "label": "License evidence"
+    },
+    {
+      "id": "SAFETY",
+      "label": "Safety prequalification"
+    },
+    {
+      "id": "FIN",
+      "label": "Financial capacity evidence"
+    }
+  ],
+  "deliveries": [
+    {
+      "vendor_id": "V-A",
+      "item": "480 V switchgear",
+      "promised_date": "2027-03-01",
+      "sources": {
+        "promised_date": {
+          "document": "data/source_docs/SYNTH-DC-001-sourcebook.md",
+          "location": "Schedule, row 2"
+        }
+      }
+    },
+    {
+      "vendor_id": "V-B",
+      "item": "480 V switchgear",
+      "promised_date": "2027-04-02",
+      "sources": {
+        "promised_date": {
+          "document": "data/source_docs/SYNTH-DC-001-sourcebook.md",
+          "location": "Schedule, row 4"
+        }
+      }
+    },
+    {
+      "vendor_id": "V-C",
+      "item": "480 V switchgear",
+      "promised_date": null,
+      "source": {
+        "document": "data/source_docs/SYNTH-DC-001-sourcebook.md",
+        "location": "Schedule notes"
+      }
+    }
+  ]
+}

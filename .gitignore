@@ -1,0 +1,11 @@
+.env
+.env.*
+!.env.example
+__pycache__/
+*.py[cod]
+eval-results/*.json
+demo-artifacts/scene-*.png
+demo-artifacts/narration.wav
+demo-artifacts/voices/
+.venv/
+venv/

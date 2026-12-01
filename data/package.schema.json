@@ -1,0 +1,39 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:amber:procurement:package:1.0",
+  "title": "Amber procurement package",
+  "type": "object",
+  "required": ["schema_version", "package_id", "scope", "requirements", "submittals", "bids", "vendors", "qualification_checks", "deliveries"],
+  "properties": {
+    "schema_version": {"const": "1.0"},
+    "package_id": {"type": "string"},
+    "source_manifest": {"type": "object", "properties": {"package_record": {"type": "object", "required": ["document", "location"], "properties": {"document": {"type": "string"}, "location": {"type": "string"}}}}},
+    "project_name": {"type": "string"},
+    "package_name": {"type": "string"},
+    "currency": {"type": "string"},
+    "required_on_site_date": {"type": ["string", "null"], "format": "date"},
+    "scope": {"type": "array", "items": {"$ref": "#/$defs/source_record"}},
+    "requirements": {"type": "array", "items": {"$ref": "#/$defs/source_record"}},
+    "submittals": {"type": "array", "items": {"$ref": "#/$defs/source_record"}},
+    "bids": {"type": "array", "items": {"allOf": [{"$ref": "#/$defs/source_record"}], "properties": {
+      "vendor_id": {"type": "string"}, "vendor_name": {"type": "string"},
+      "total_price": {"type": ["number", "null"], "minimum": 0}, "currency": {"type": "string"},
+      "included_scope_ids": {"type": "array", "items": {"type": "string"}},
+      "exclusions": {"type": "array", "items": {"$ref": "#/$defs/source_record"}},
+      "scope_add_alternates": {"type": "array", "items": {"$ref": "#/$defs/scope_add_alternate"}}
+    }}},
+    "vendors": {"type": "array", "items": {"$ref": "#/$defs/source_record"}},
+    "qualification_checks": {"type": "array", "items": {"type": "object"}},
+    "deliveries": {"type": "array", "items": {"$ref": "#/$defs/source_record"}},
+    "lead_time_requests": {"type": "array", "items": {"type": "object", "required": ["item_category"], "properties": {"item_category": {"type": "string"}, "vendor_id": {"type": ["string", "null"]}, "source": {"type": "object"}}}},
+    "lead_time_history": {"type": "array", "items": {"type": "object", "required": ["item_category", "lead_time_days", "source"], "properties": {"item_category": {"type": "string"}, "vendor_id": {"type": ["string", "null"]}, "lead_time_days": {"type": "integer", "minimum": 1}, "status": {"type": "string"}, "source": {"type": "object", "required": ["document", "location"]}}}},
+    "product_search": {"type": "object", "properties": {"requirements": {"type": "array", "items": {"type": "object"}}, "candidates": {"type": "array", "items": {"type": "object"}}}}
+  },
+  "$defs": {
+    "source_record": {"type": "object", "properties": {"source": {"type": "object"}, "sources": {"type": "object"}}},
+    "scope_add_alternate": {"type": "object", "required": ["scope_id", "price", "source"], "properties": {
+      "scope_id": {"type": "string"}, "price": {"type": "number", "minimum": 0}, "currency": {"type": "string"},
+      "source": {"type": "object", "required": ["document", "location"], "properties": {"document": {"type": "string", "minLength": 1}, "location": {"type": "string", "minLength": 1}}}
+    }}
+  }
+}

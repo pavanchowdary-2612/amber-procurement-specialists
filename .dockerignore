@@ -1,0 +1,11 @@
+.git
+.venv
+venv
+__pycache__
+*.py[cod]
+eval
+eval-results
+demo
+demo-artifacts
+pitch-deck
+*.pptx

@@ -1,0 +1,63 @@
+1
+00:00:00,000 --> 00:00:07,078
+Track 03 builds procurement specialists Amber can call when a sourcing decision needs focused evidence work.
+
+2
+00:00:07,428 --> 00:00:15,946
+This demonstration uses authored synthetic bids and sourcebooks. Each visible finding links to its cited record and location.
+
+3
+00:00:16,296 --> 00:00:25,779
+BluePeak has the lowest raw quote at seven hundred sixty-eight thousand dollars, but excludes required scope. It is not comparable yet.
+
+4
+00:00:26,129 --> 00:00:35,381
+The supplied submittal shows fifty kiloamp fault rating against a sixty-five kiloamp requirement. Another required value is unstated.
+
+5
+00:00:35,731 --> 00:00:45,454
+Qualification evidence is evaluated as supplied. A flagged record stays flagged, and missing records stay unknown rather than being guessed.
+
+6
+00:00:45,804 --> 00:00:54,617
+Delivery dates are checked against the required on-site date. One commitment is late and one is missing, so both need follow-up.
+
+7
+00:00:54,967 --> 00:01:04,590
+The review queue combines source-backed findings. The risk case has no vendor passing every supplied gate, and a person makes the award decision.
+
+8
+00:01:04,940 --> 00:01:15,777
+The specialist checks run as deterministic Python with no external model call or API fee. Every finding carries confidence and a source for a person to verify.
+
+9
+00:01:16,127 --> 00:01:26,190
+Now the clean synthetic case passes the supplied evidence gates. The suite presents Vendor BluePeak as a conditional candidate, pending human approval.
+
+10
+00:01:26,540 --> 00:01:48,525
+In the leveling example, BluePeak's seven hundred sixty-eight thousand dollar base quote is missing two items. Its cited add-alternates add seventy-seven thousand dollars, making its comparable total eight hundred forty-five thousand. Aster's eight hundred forty-two thousand is lower on the same scope; the award remains a human decision.
+
+11
+00:01:48,875 --> 00:02:04,362
+Twelve clearly synthetic completed orders produce a 171.5-day median and an empirical percentile range. The sample-size score is not calibrated probability, so this remains an advisory estimate for human validation.
+
+12
+00:02:04,712 --> 00:02:20,623
+The supplied catalog records are synthetic. Candidate A meets the explicit values after voltage normalization from volts to kilovolts; Candidate B falls short on short-circuit rating. An engineer must approve any substitution.
+
+13
+00:02:20,973 --> 00:02:34,360
+The local reader extracts selectable PDF page text and spreadsheet rows with locations. The file is kept in memory, and a person still maps and verifies the values before specialist analysis.
+
+14
+00:02:34,710 --> 00:02:45,887
+The historical range and both product alternatives enter the review queue. Amber keeps the candidate result advisory and leaves the final purchasing decision with a qualified person.
+
+15
+00:02:46,237 --> 00:03:01,549
+The specialists and source reader are available through the local HTTP app, while each specialist can be called over MCP. Live vendor search, scanned-document OCR, and fully automatic package normalization are not included.
+
+16
+00:03:01,899 --> 00:03:18,140
+Six procurement specialists share structured, source-grounded results. Our evaluation uses four authored synthetic scenarios. It checks expected rule behavior and traceability, not accuracy across real supplier packages.

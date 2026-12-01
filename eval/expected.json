@@ -1,0 +1,50 @@
+{
+  "bid_count": 3,
+  "lowest_quote_vendor": "V-B",
+  "scope_gap_vendors": [
+    "V-B"
+  ],
+  "spec_deviation_count": 1,
+  "spec_missing_or_uncertain_count": 1,
+  "vendor_flag_ids": [
+    "V-B"
+  ],
+  "unknown_qualification_count": 4,
+  "delivery_risk_ids": [
+    "V-B"
+  ],
+  "unknown_delivery_count": 1,
+  "vendor_b_scope_complete_price": null,
+  "compliance_handoff_count": 9,
+  "review_by_vendor_count": 3,
+  "award_decision_is_deferred": true,
+  "all_findings_have_source": true,
+  "source_artifacts_exist": true,
+  "decision_requires_human": true,
+  "clean_case_recommendation_vendor": "V-B",
+  "clean_case_no_review_queue": true,
+  "clean_case_recommendation_requires_human_approval": true,
+  "clean_case_recommendation_evidence_exists": true,
+  "missing_case_submittal_flagged_for_vendor_a": true,
+  "missing_case_vendor_profile_flagged_for_c": true,
+  "missing_case_delivery_flagged_for_a": true,
+  "missing_case_requires_human_review": true,
+  "levelled_case_vendor_b_common_total": 845000,
+  "levelled_case_lowest_comparable_vendor": "V-A",
+  "levelled_case_recommendation_vendor": "V-A",
+  "levelled_case_award_deferred": true,
+  "levelled_case_alternate_sources_exist": true,
+  "levelled_case_lead_time_n": 12,
+  "levelled_case_lead_time_estimate": 171.5,
+  "levelled_case_lead_time_human_review": true,
+  "levelled_product_candidate_order": [
+    "ALT-A",
+    "ALT-B"
+  ],
+  "levelled_product_first_status": "potential_match",
+  "levelled_product_second_status": "does_not_meet_all_requirements",
+  "levelled_product_needs_engineer_review": true,
+  "levelled_product_citations_exist": true,
+  "insufficient_lead_time_history_abstains": true,
+  "levelled_advisory_results_enter_human_queue": true
+}
