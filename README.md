@@ -143,11 +143,9 @@ The evaluator checks four synthetic scenarios: risk, clean evidence with a condi
 
 The narrated, captioned walkthrough is generated locally using Windows speech synthesis and synthetic source material. Recording makes no model/API calls.
 
-<video src="demo-artifacts/amber-track03-demo.webm" controls width="100%">
-  <track kind="captions" src="demo-artifacts/amber-track03-demo.srt" srclang="en" label="English" default>
-  Your viewer does not support inline video playback. <a href="demo-artifacts/amber-track03-demo.webm">Watch the narrated demo video</a>.
-</video>
+[![Watch the narrated demo video](demo-artifacts/demo-preview.gif)](https://github.com/pavanchowdary-2612/amber-procurement-specialists/raw/main/demo-artifacts/amber-track03-demo.webm)
 
+- [Full narrated video (WEBM, 3m 18s)](demo-artifacts/amber-track03-demo.webm)
 - [Captions (SRT)](demo-artifacts/amber-track03-demo.srt)
 
 To re-record on Windows, start the app, install recorder-only dependencies, then run:
